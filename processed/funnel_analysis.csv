@@ -1,0 +1,6 @@
+step,user_count,conversion_rate
+signup,10000,
+first_session,10000,1.0
+active_5_plus,9560,0.956
+invited_user,9002,0.94163179916318
+is_paid,6130,0.6809597867140635

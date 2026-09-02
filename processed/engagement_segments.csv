@@ -1,0 +1,4 @@
+user_segment,user_count,avg_events,avg_sessions
+Power User,2072,194.0,194.0
+Regular User,4664,88.5,88.5
+Casual User,3264,27.9,27.9

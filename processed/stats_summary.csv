@@ -1,0 +1,3 @@
+test,statistic,p_value
+ANOVA: Plan Type vs LTV,5637.091750303848,0.0
+Point-Biserial: Churn vs Event Count,-0.4643087879855011,0.0

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NorthPeak Pro | Advanced SaaS Analytics</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #0A0E1A; color: #E8ECF5; font-family: 'Inter', system-ui, sans-serif; }
+        .card { background-color: #111A2E; border: 1px solid #232D45; border-radius: 12px; margin-bottom: 24px; }
+        .header { padding: 40px 0; border-bottom: 1px solid #232D45; margin-bottom: 40px; }
+        .kpi-val { font-size: 2rem; font-weight: bold; color: #4C8BF5; }
+        .kpi-label { font-size: 0.8rem; text-transform: uppercase; color: #8891A8; }
+        .kpi-note { font-size: 0.7rem; color: #667085; margin-top: 4px; }
+        iframe { border: none; width: 100%; height: 450px; border-radius: 8px; }
+        .table { color: #E8ECF5; }
+        .table-hover tbody tr:hover { background-color: #1A2338; color: white; }
+    </style>
+</head>
+<body>
+    <div class="header text-center">
+        <h1>NorthPeak Pro</h1>
+        <p class="text-muted">Enterprise-Grade SaaS Analytics & Predictive Insights</p>
+    </div>
+
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-md-3">
+                <div class="card p-3">
+                    <div class="kpi-label">Latest Complete MRR</div>
+                    <div class="kpi-val">$529,000</div>
+                    <div class="kpi-note">as of 2026-05 (excludes partial final month)</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card p-3">
+                    <div class="kpi-label">Avg LTV/CAC (paid)</div>
+                    <div class="kpi-val">32.07x</div>
+                    <div class="kpi-note">Direct (organic) excluded — $0 CAC</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card p-3">
+                    <div class="kpi-label">Churn Model AUC</div>
+                    <div class="kpi-val">0.982</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card p-3">
+                    <div class="kpi-label">Paying Users</div>
+                    <div class="kpi-val">4,143</div>
+                    <div class="kpi-note">last complete month</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-8">
+                <div class="card p-3">
+                    <h5>Revenue Growth</h5>
+                    <iframe src="../charts/mrr_trend.html"></iframe>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Channel Efficiency</h5>
+                    <iframe src="../charts/ltv_cac.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card p-3">
+                    <h5>Retention Cohorts</h5>
+                    <iframe src="../charts/cohort_heatmap.html"></iframe>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card p-3">
+                    <h5>Conversion Funnel</h5>
+                    <iframe src="../charts/funnel.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-7">
+                <div class="card p-3">
+                    <h5>Top Churn Predictors</h5>
+                    <iframe src="../charts/ml_importance.html"></iframe>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card p-3">
+                    <h5>Top At-Risk Accounts</h5>
+                    <table class="table table-sm table-hover">
+                        <thead>
+                            <tr>
+                                <th>User ID</th>
+                                <th>Plan</th>
+                                <th>LTV</th>
+                                <th>Risk</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>67e16501</td><td>Starter</td><td>$29</td><td class='text-danger'>95.7%</td></tr><tr><td>0795645c</td><td>Free</td><td>$0</td><td class='text-danger'>94.8%</td></tr><tr><td>6ddf8d52</td><td>Growth</td><td>$711</td><td class='text-danger'>91.1%</td></tr><tr><td>e288d203</td><td>Free</td><td>$0</td><td class='text-danger'>90.0%</td></tr><tr><td>8de5615f</td><td>Starter</td><td>$145</td><td class='text-danger'>86.9%</td></tr><tr><td>e18b9ead</td><td>Free</td><td>$0</td><td class='text-danger'>86.9%</td></tr><tr><td>b48cb8f5</td><td>Free</td><td>$0</td><td class='text-danger'>86.5%</td></tr><tr><td>2d806719</td><td>Growth</td><td>$79</td><td class='text-danger'>83.3%</td></tr><tr><td>4460adf8</td><td>Free</td><td>$0</td><td class='text-danger'>81.9%</td></tr><tr><td>75b00469</td><td>Growth</td><td>$1,264</td><td class='text-danger'>80.7%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-5 text-muted">
+        &copy; 2026 NorthPeak Pro Analytics Pipeline
+    </footer>
+</body>
+</html>

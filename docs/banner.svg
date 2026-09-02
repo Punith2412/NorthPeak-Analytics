@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0E1A"/>
+      <stop offset="100%" style="stop-color:#111A2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4C8BF5"/>
+      <stop offset="100%" style="stop-color:#34D399"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#162033"/>
+      <stop offset="100%" style="stop-color:#111A2E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#232D45" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="200" y1="0" x2="200" y2="420"/>
+    <line x1="400" y1="0" x2="400" y2="420"/>
+    <line x1="600" y1="0" x2="600" y2="420"/>
+    <line x1="800" y1="0" x2="800" y2="420"/>
+    <line x1="1000" y1="0" x2="1000" y2="420"/>
+  </g>
+
+  <!-- Accent bar top -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+  <!-- Title block -->
+  <text x="60" y="95" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#E8ECF5">NorthPeak Pro</text>
+  <text x="60" y="135" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" fill="#8891A8">Enterprise SaaS Analytics &amp; Predictive Modeling</text>
+
+  <!-- KPI cards -->
+  <g>
+    <!-- Card 1 -->
+    <rect x="60" y="180" width="240" height="110" rx="12" fill="url(#card)" stroke="#232D45"/>
+    <text x="80" y="215" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#8891A8" letter-spacing="1">LATEST COMPLETE MRR</text>
+    <text x="80" y="255" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#4C8BF5">$529,000</text>
+
+    <!-- Card 2 -->
+    <rect x="320" y="180" width="240" height="110" rx="12" fill="url(#card)" stroke="#232D45"/>
+    <text x="340" y="215" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#8891A8" letter-spacing="1">AVG LTV / CAC (PAID)</text>
+    <text x="340" y="255" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#34D399">32.07x</text>
+
+    <!-- Card 3 -->
+    <rect x="580" y="180" width="240" height="110" rx="12" fill="url(#card)" stroke="#232D45"/>
+    <text x="600" y="215" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#8891A8" letter-spacing="1">CHURN MODEL AUC</text>
+    <text x="600" y="255" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#F5A623">0.982</text>
+
+    <!-- Card 4 -->
+    <rect x="840" y="180" width="280" height="110" rx="12" fill="url(#card)" stroke="#232D45"/>
+    <text x="860" y="215" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#8891A8" letter-spacing="1">USERS · POWER / REGULAR / CASUAL</text>
+    <text x="860" y="255" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#E8ECF5">2.1k · 4.7k · 3.3k</text>
+  </g>
+
+  <!-- Footer strip -->
+  <text x="60" y="360" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#667085">DuckDB · Gradient Boosting · Cohort Retention · LTV/CAC · Executive Report + Workbook</text>
+  <text x="60" y="390" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#4C8BF5">10,000 users · 18-month simulation · fully reproducible pipeline</text>
+</svg>
